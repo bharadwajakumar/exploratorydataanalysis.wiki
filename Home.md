@@ -16,3 +16,9 @@
 [Data-Preprocessing-Part-1.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10253301/Data-Preprocessing-Part-1.pdf)
 
 
+
+## Links
+
+For KNN based Imputation
+
+https://www.listendata.com/2017/12/k-nearest-neighbor-step-by-step-tutorial.html  
