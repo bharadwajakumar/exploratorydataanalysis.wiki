@@ -15,6 +15,9 @@
 
 [Data-Preprocessing-Part-1.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10253301/Data-Preprocessing-Part-1.pdf)
 
+https://www.kaggle.com/code/residentmario/simple-techniques-for-missing-data-imputation/notebook
+
+https://towardsdatascience.com/handling-missing-data-like-a-pro-part-3-model-based-multiple-imputation-methods-bdfe85f93087
 
 
 ## Links
