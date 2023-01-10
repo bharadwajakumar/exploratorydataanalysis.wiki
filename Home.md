@@ -6,7 +6,8 @@
 
 [Data cleaning.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10253296/Data.cleaning.pdf)
 
-[Uploading [Lyman_Ott,_Michael_Longnecker]_An_Introduction_to(BookZZ.org).pdf…]()
+[[Lyman_Ott,_Michael_Longnecker]_An_Introduction_to(BookZZ.org).pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10382436/Lyman_Ott._Michael_Longnecker._An_Introduction_to.BookZZ.org.pdf)
+
 
 
 [Data Preparation for Machine Learning - Data Cleaning, Feature Selection.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10253298/Data.Preparation.for.Machine.Learning.-.Data.Cleaning.Feature.Selection.pdf)
