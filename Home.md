@@ -12,6 +12,10 @@
 
 [Data Preparation for Machine Learning - Data Cleaning, Feature Selection.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10253298/Data.Preparation.for.Machine.Learning.-.Data.Cleaning.Feature.Selection.pdf)
 
+## Syllabus Topics for CAT-1
+
+[CAT-1 Syllabus.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10391322/CAT-1.Syllabus.pdf)
+
 
 
 ## **Materials**
