@@ -28,3 +28,5 @@ https://towardsdatascience.com/handling-missing-data-like-a-pro-part-3-model-bas
 For KNN based Imputation
 
 https://www.listendata.com/2017/12/k-nearest-neighbor-step-by-step-tutorial.html  
+
+https://byjus.com/maths/covariance/
