@@ -36,3 +36,5 @@ For KNN based Imputation
 https://www.listendata.com/2017/12/k-nearest-neighbor-step-by-step-tutorial.html  
 
 https://byjus.com/maths/covariance/
+
+https://www.statisticshowto.com/iid-statistics/
