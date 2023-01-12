@@ -20,6 +20,8 @@
 
 ## **Materials**
 
+https://analyticsindiamag.com/a-complete-guide-to-categorical-data-encoding/
+
 [Data-Preprocessing-Part-1.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10253301/Data-Preprocessing-Part-1.pdf)
 
 https://www.kaggle.com/code/residentmario/simple-techniques-for-missing-data-imputation/notebook
