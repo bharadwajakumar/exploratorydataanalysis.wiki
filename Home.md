@@ -28,7 +28,11 @@ https://www.kaggle.com/code/residentmario/simple-techniques-for-missing-data-imp
 
 https://towardsdatascience.com/handling-missing-data-like-a-pro-part-3-model-based-multiple-imputation-methods-bdfe85f93087
 
+http://onbiostatistics.blogspot.com/2012/10/missingness-mechanism-mcar-mar-and-mnar.html
 
+https://stefvanbuuren.name/fimd/sec-MCAR.html
+
+https://stefvanbuuren.name/fimd/sec-nutshell.html
 ## Links
 
 For KNN based Imputation
