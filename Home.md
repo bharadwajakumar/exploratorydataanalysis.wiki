@@ -33,6 +33,19 @@ http://onbiostatistics.blogspot.com/2012/10/missingness-mechanism-mcar-mar-and-m
 https://stefvanbuuren.name/fimd/sec-MCAR.html
 
 https://stefvanbuuren.name/fimd/sec-nutshell.html
+
+
+Outlier
+
+https://medium.com/datasciencearth/local-outlier-factor-7821b5651bc5
+
+https://towardsdev.com/outlier-detection-using-k-means-clustering-in-python-214188fc90e8
+
+https://medium.com/@dilip.voleti/dbscan-algorithm-for-fraud-detection-outlier-detection-in-a-data-set-60a10ad06ea8
+
+https://www.geeksforgeeks.org/dbscan-clustering-in-ml-density-based-clustering/
+
+
 ## Links
 
 For KNN based Imputation
