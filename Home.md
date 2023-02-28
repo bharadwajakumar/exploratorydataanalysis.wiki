@@ -45,6 +45,15 @@ https://medium.com/@dilip.voleti/dbscan-algorithm-for-fraud-detection-outlier-de
 
 https://www.geeksforgeeks.org/dbscan-clustering-in-ml-density-based-clustering/
 
+https://www.analyticsvidhya.com/blog/2021/07/anomaly-detection-using-isolation-forest-a-complete-guide/
+
+https://quantdare.com/what-is-the-difference-between-feature-extraction-and-feature-selection/
+
+https://vitalflux.com/machine-learning-feature-selection-feature-extraction/
+
+https://medium.com/@yashdagli98/feature-selection-using-relief-algorithms-with-python-example-3c2006e18f83
+
+
 
 ## Links
 
