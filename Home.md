@@ -16,6 +16,7 @@
 
 [CAT-1 Syllabus.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10391322/CAT-1.Syllabus.pdf)
 
+[CAT-2 Syllabus.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10848638/CAT-2.Syllabus.pdf)
 
 
 ## **Materials**
