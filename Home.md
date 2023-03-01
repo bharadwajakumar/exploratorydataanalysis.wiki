@@ -12,7 +12,7 @@
 
 [Data Preparation for Machine Learning - Data Cleaning, Feature Selection.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10253298/Data.Preparation.for.Machine.Learning.-.Data.Cleaning.Feature.Selection.pdf)
 
-## Syllabus Topics for CAT-1
+## Syllabus Topics for CAT
 
 [CAT-1 Syllabus.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10391322/CAT-1.Syllabus.pdf)
 
@@ -54,7 +54,13 @@ https://vitalflux.com/machine-learning-feature-selection-feature-extraction/
 
 https://medium.com/@yashdagli98/feature-selection-using-relief-algorithms-with-python-example-3c2006e18f83
 
+[feature_selection_chapter.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10856788/feature_selection_chapter.pdf)
 
+https://www.kdnuggets.com/2017/11/rapidminer-evolutionary-algorithms-feature-selection.html
+
+https://www.geeksforgeeks.org/encoding-methods-in-genetic-algorithm/
+
+https://radhajayaraman11.medium.com/feature-selection-using-genetic-algorithm-2f915d1349b0
 
 ## Links
 
