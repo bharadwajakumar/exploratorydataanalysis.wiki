@@ -19,6 +19,9 @@
 [CAT-2 Syllabus.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/10848638/CAT-2.Syllabus.pdf)
 
 
+[Topics for FAT.pdf](https://github.com/bharadwajakumar/exploratorydataanalysis/files/11242369/Topics.for.FAT.pdf)
+
+
 ## **Materials**
 
 https://analyticsindiamag.com/a-complete-guide-to-categorical-data-encoding/
