@@ -62,6 +62,24 @@ https://www.geeksforgeeks.org/encoding-methods-in-genetic-algorithm/
 
 https://radhajayaraman11.medium.com/feature-selection-using-genetic-algorithm-2f915d1349b0
 
+https://towardsdatascience.com/the-mathematics-behind-principal-component-analysis-fff2d7f4b643
+
+https://ml-explained.com/blog/kernel-pca-explained
+
+https://medium.com/analytics-vidhya/locally-linear-embedding-lle-data-mining-b956616d24e9
+
+https://www.oreilly.com/content/an-illustrated-introduction-to-the-t-sne-algorithm/
+
+https://www.javatpoint.com/apriori-algorithm-in-machine-learning
+
+https://www.javatpoint.com/fp-growth-algorithm-in-data-mining
+
+https://www.youtube.com/watch?v=VB8KWm8MXss
+
+https://data-mining.philippe-fournier-viger.com/introduction-high-utility-itemset-mining/
+
+https://www.youtube.com/watch?v=353McQEiQ-8
+
 ## Links
 
 For KNN based Imputation
